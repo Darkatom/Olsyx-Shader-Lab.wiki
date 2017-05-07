@@ -28,11 +28,11 @@ This shader holds the standard realistic shadering for objects. It was made than
 
 ## How to use
 You will need to import the following files into your Unity project:
-* Olsyx_Standard.shader - This is the shader itself
-* OlsyxLighting.cginc - Lighting library
-* OlsyxShadows.cginc - Shadow casting library
-* OlsyxShaderGUI.cs - Base script for all my custom shader inspector GUIs
-* OlsyxStandardShaderGUI.cs - This shader's custom GUI
+* `Olsyx_Standard.shader` - This is the shader itself
+* `OlsyxLighting.cginc` - Lighting library
+* `OlsyxShadows.cginc` - Shadow casting library
+* `OlsyxShaderGUI.cs` - Base script for all my custom shader inspector GUIs
+* `OlsyxStandardShaderGUI.cs` - This shader's custom GUI
 
 ## Performance
 Great performance.

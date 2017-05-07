@@ -9,8 +9,8 @@ Every shader here is protected under the [LGPL-3.0 license](https://tldrlegal.co
 * Glitch
 * Single Lights
 * Variations
-  * Crazy Parrot Shader
-  * Standard Transition Shader
+  * Crazy Parrot
+  * Standard Transition
 
 ### Shader Libraries
 * Olsyx Lighting

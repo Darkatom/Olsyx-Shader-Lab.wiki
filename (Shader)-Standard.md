@@ -11,7 +11,7 @@ This shader holds the standard realistic shadering for objects. It was made than
 * Shadow casting
 
 ## GUI
-![Standard Shader GUI](https://github.com/Darkatom/Olsyx-Shader-Lab/blob/master/Assets/Screenshots/Standard_GUI.PNG?raw=true)
+![Standard Shader GUI](https://github.com/Darkatom/Olsyx-Shader-Lab/blob/master/Assets/Screenshots/GUIs/Standard_GUI.PNG?raw=true)
 
 Main maps: 
 * Albedo + Tint, with Render Options: Opaque, Fade, Cutout and Transparent

@@ -4,12 +4,20 @@ Every shader here is protected under the [LGPL-3.0 license](https://tldrlegal.co
 
 ## Index
 ### Shaders
-* Standard
-* Single Lights
+* Standard Shader
 * Toon Shader
+* Glitch
+* Single Lights
 * Variations
-  * Crazy Parrot
-  * Standard Transition
+  * Crazy Parrot Shader
+  * Standard Transition Shader
+
+### Shader Libraries
+* Olsyx Lighting
+* Olsyx Shadows
+* Olsyx Toon Shader
+* Olsyx Transition
+* Olsyx Glitch
 
 ### Scripts
 * Scorch

@@ -1,8 +1,4 @@
-# Olsyx Shader Lab wiki
-
-Welcome to my shader lab! 
-
-This is the home page. Here you will find the index to each shader documentation and a little scope of what I am planning next. Each shader page is fully documented with the sources I learnt from, algorithms and images showing the full potential of each shader.
+Welcome to my shader lab! This is the home page. Here you will find the index to each shader documentation and a little scope of what I am planning next. Each shader page is fully documented with the sources I learnt from, algorithms and images showing the full potential of each shader.
 
 Every shader here is protected under the [LGPL-3.0 license](https://tldrlegal.com/license/gnu-lesser-general-public-license-v3-(lgpl-3)#summary), which states that everything is provided as-is, you can use them **freely** in any of your projects, both free and commercial ones, as long as you credit me as the author for them.
 

@@ -4,23 +4,23 @@ Every shader here is protected under the [LGPL-3.0 license](https://tldrlegal.co
 
 ## Index
 ### Shaders
-* [Standard](/(Shader)-Standard) 
-* Toon Shader
-* Glitch
-* Single Lights
+* [Standard](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Standard)
+* [Toon Shader](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Toon-Shader)
+* [Glitch](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Glitch)
+* [Single Lights](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Single-Lights)
 * Variations
-  * Crazy Parrot
-  * Standard Transition
+  * [Crazy Parrot](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Crazy-Parrot)
+  * [Standard Transition](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Standard-Transition)
 
 ### Shader Libraries
-* Olsyx Lighting
-* Olsyx Shadows
-* Olsyx Toon
-* Olsyx Transition
-* Olsyx Glitch
+* [Olsyx Lighting](/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Lighting)
+* [Olsyx Shadows](/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Shadows)
+* [Olsyx Toon](/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Toon)
+* [Olsyx Transition](/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Transition)
+* [Olsyx Glitch](/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Glitch)
 
 ### Scripts
-* Scorch
+* [Scorch](/Darkatom/Olsyx-Shader-Lab/wiki/(Script)-Scorch)
 
 ## Road-map
 * Rim light. The Toon Shader does have something similar —the unlit property—, but I want actual rim light.

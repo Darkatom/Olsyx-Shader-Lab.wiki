@@ -14,14 +14,14 @@ This shader holds the standard realistic shadering for objects. It was made than
 ## GUI
 ![Standard Shader GUI](https://github.com/Darkatom/Olsyx-Shader-Lab/blob/master/Assets/Screenshots/GUIs/Standard_GUI.PNG?raw=true)
 
-Main maps: 
+### Main maps
 * Albedo + Tint, with Render Options: Opaque, Fade, Cutout and Transparent
 * Metallic, with options: Uniform, Smoothnes, Metallic Alpha
 * Normals
 * Emission
 * Occlusion
 
-Secondary maps - Details
+### Secondary maps - Details
 * Mask
 * Albedo
 * Normals

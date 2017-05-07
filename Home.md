@@ -15,7 +15,7 @@ Every shader here is protected under the [LGPL-3.0 license](https://tldrlegal.co
 ### Shader Libraries
 * Olsyx Lighting
 * Olsyx Shadows
-* Olsyx Toon Shader
+* Olsyx Toon
 * Olsyx Transition
 * Olsyx Glitch
 

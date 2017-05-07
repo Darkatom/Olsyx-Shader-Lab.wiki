@@ -2,8 +2,19 @@
 
 This shader holds the standard realistic shadering for objects. It was made thanks to CatlikeCoding's render tutorials (see sources section). It basically holds most, if not all, the code explained in those tutorials. The code is explained at [Olsyx Lighting Library](https://github.com/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Lighting), but I recommend to take a deep look at the tutorials, as they are my base for everything.
 
+## Features
+* Indirect Light + Direct Light 
+* Normals
+* Forward pass
+* Deferred pass
+* Shadows on the object
+* Shadow casting
+
+## GUI
+![Standard Shader GUI](https://github.com/Darkatom/Olsyx-Shader-Lab/blob/master/Assets/Screenshots/Standard_GUI.PNG?raw=true)
+
 Main maps: 
-* Albedo, with Render Options: opaque, fade, cutout and transparent
+* Albedo + Tint, with Render Options: Opaque, Fade, Cutout and Transparent
 * Metallic, with options: Uniform, Smoothnes, Metallic Alpha
 * Normals
 * Emission
@@ -14,8 +25,17 @@ Secondary maps - Details
 * Albedo
 * Normals
 
+## How to use
+You will need to import the following files into your Unity project:
+* Olsyx_Standard.shader - This is the shader itself
+* OlsyxLighting.cginc - Lighting library
+* OlsyxShadows.cginc - Shadow casting library
+* OlsyxShaderGUI.cs - Base script for all my custom shader inspector GUIs
+* OlsyxStandardShaderGUI.cs - This shader's custom GUI
 
+## Performance
+Great performance.
 
 * * *
-Sources:
+## Sources:
  * [CatlikeCoding's Render Tutorials](catlikecoding.com/unity/tutorials/)

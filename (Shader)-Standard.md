@@ -9,6 +9,7 @@ This shader holds the standard realistic shadering for objects. It was made than
 * Deferred pass
 * Shadows on the object
 * Shadow casting
+* It **DOES NOT** work with baked lights
 
 ## GUI
 ![Standard Shader GUI](https://github.com/Darkatom/Olsyx-Shader-Lab/blob/master/Assets/Screenshots/GUIs/Standard_GUI.PNG?raw=true)

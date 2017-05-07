@@ -4,7 +4,7 @@ Every shader here is protected under the [LGPL-3.0 license](https://tldrlegal.co
 
 ## Index
 ### Shaders
-* Standard Shader
+* Standard 
 * Toon Shader
 * Glitch
 * Single Lights

@@ -12,15 +12,9 @@ Every shader here is protected under the [LGPL-3.0 license](https://tldrlegal.co
   * [Crazy Parrot](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Crazy-Parrot)
   * [Standard Transition](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Standard-Transition)
 
-### Shader Libraries
-* [Olsyx Lighting](/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Lighting)
-* [Olsyx Shadows](/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Shadows)
-* [Olsyx Toon](/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Toon)
-* [Olsyx Transition](/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Transition)
-* [Olsyx Glitch](/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Glitch)
-
 ### Scripts
 * [Scorch](/Darkatom/Olsyx-Shader-Lab/wiki/(Script)-Scorch)
+* [Exposition Camera](/Darkatom/Olsyx-Shader-Lab/wiki/(Script)-Exposition-Camera)
 
 ## Road-map
 * Rim light. The Toon Shader does have something similar —the unlit property—, but I want actual rim light.

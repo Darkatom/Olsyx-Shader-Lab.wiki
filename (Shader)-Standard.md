@@ -1,4 +1,6 @@
-![Standard Shader](https://github.com/Darkatom/Olsyx-Shader-Lab/blob/master/Assets/Screenshots/Standard.PNG?raw=true)
+![Standard Shader](https://github.com/Darkatom/Olsyx-Shader-Lab/Screenshots/Standard.PNG?raw=true)
+
+For a detailed explanation on the code, check [CatlikeCoding Rendering Tutorials](http://catlikecoding.com/unity/tutorials/).
 
 This shader holds the standard realistic shadering for objects. It was made thanks to CatlikeCoding's render tutorials (see sources section). It basically holds most, if not all, the code explained in those tutorials. The code is explained at [Olsyx Lighting Library](https://github.com/Darkatom/Olsyx-Shader-Lab/wiki/(Library)-Olsyx-Lighting), but I recommend to take a deep look at the tutorials, as they are my base for everything.
 
@@ -12,7 +14,7 @@ This shader holds the standard realistic shadering for objects. It was made than
 * It **DOES NOT** work with baked lights
 
 ## GUI
-![Standard Shader GUI](https://github.com/Darkatom/Olsyx-Shader-Lab/blob/master/Assets/Screenshots/GUIs/Standard_GUI.PNG?raw=true)
+![Standard Shader GUI](https://github.com/Darkatom/Olsyx-Shader-Lab/Screenshots/GUIs/Standard_GUI.PNG?raw=true)
 
 ### Main maps
 * Albedo + Tint, with Render Options: Opaque, Fade, Cutout and Transparent

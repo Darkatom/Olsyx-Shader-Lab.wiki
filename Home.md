@@ -4,7 +4,7 @@ Every shader here is protected under the [LGPL-3.0 license](https://tldrlegal.co
 
 ## Index
 ### Shaders
-* [Standard](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Standard)
+* Standard Lighting. Check [CatlikeCoding Rendering Tutorials](http://catlikecoding.com/unity/tutorials/)
 * [Toon Shader](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Toon-Shader)
 * [Glitch](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Glitch)
 * [Single Lights](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Single-Lights)

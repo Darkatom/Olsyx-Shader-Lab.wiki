@@ -10,7 +10,7 @@ Every shader here is protected under the [LGPL-3.0 license](https://tldrlegal.co
 * [Single Lights](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Single-Lights)
 * Variations
   * [Crazy Parrot](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Crazy-Parrot)
-  * [Standard Transition](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Standard-Transition)
+  * [Transition](/Darkatom/Olsyx-Shader-Lab/wiki/(Shader)-Transition)
 
 ### Scripts
 * [Scorch](/Darkatom/Olsyx-Shader-Lab/wiki/(Script)-Scorch)

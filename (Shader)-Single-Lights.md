@@ -36,7 +36,7 @@ float4 fragmentShader(vsOut psIn) : SV_Target {
     return AmbientLight + DiffuseLight;
 }
 ```
-We take the _UNITY_LIGHTMODEL_AMBIENT_ to have ambient light in our model.
+We take the _UNITY_LIGHTMODEL_AMBIENT_ to get the ambient light in the scene.
 
 To find out how much light is being diffused by the surface, we need to know find the dot product of the light direction and the normal of the surface. Dot product literally means "how much of v1 goes in v2". 
 

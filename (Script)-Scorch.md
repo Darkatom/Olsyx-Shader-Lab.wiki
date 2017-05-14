@@ -1,7 +1,7 @@
 ### What does it do?
 It will increase the value of a shader attribute from 0 to 1 while the _Space_ key is down. 
 
-[Gif]
+![Scorch Me](https://github.com/Darkatom/Olsyx-Shader-Lab/blob/master/Screenshots/scorch-me.gif)
 
 It is called _Scorch_ because it was originally created to animate my Transition Shader, which was intended to simulate an object getting scorched.
 

@@ -1,12 +1,20 @@
 ### What does it do?
-[Description]
+It will increase the value of a shader attribute from 0 to 1 while the _Space_ key is down. 
 
-[Image]
+[Gif]
+
+It is called _Scorch_ because it was originally created to animate my Transition Shader, which was intended to simulate an object getting scorched.
 
 ## Code
-### FeatureName
-[Each feature's code explained as snippets]
+```C#
+if (currentScorch < 1) {
+    currentScorch += (float) Math.Abs(Math.Sin(Time.deltaTime));
+    if (currentScorch > 1)
+        currentScorch = 1;
 
-## Sources
-
-## License
+        mat.SetFloat("_TransitionValue", currentScorch);
+    }
+}
+```
+The variable _currentScorch_ is increased by adding `|sin(deltaTime)|`. We take the absolute value of the function to avoid the negative values of the sinus. 
+Once _currentScorch_ value is greater than 1, we stop adding to it. This range could be scaled to the shader's necessities. 

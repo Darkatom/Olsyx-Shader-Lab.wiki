@@ -92,6 +92,6 @@ Simply explained: we need to know how much of the half vector between the light 
 **NOTE:** The _UNITY_LIGHTMODEL_AMBIENT_ is a legacy variable now, and shouldn't be used. Check the _Olsyx Tool Bag_ to get how to deal with ambient light.				
 
 ## Sources
-* [CatlikeCoding Rendering Tutorials](http://catlikecoding.com/unity/tutorials/)
+* [CatlikeCoding Rendering Tutorials](http://catlikecoding.com/unity/tutorials/).
 * [ARLab](http://arlab.me.iastate.edu) for the Lambertian reflectance model image, found in Google.
 * [Coolcodea](https://coolcodea.files.wordpress.com) for the Specular light image, found in Google.

@@ -6,6 +6,13 @@ It will increase the value of a shader attribute from 0 to 1 while the _Space_ k
 It is called _Scorch_ because it was originally created to animate my Transition Shader, which was intended to simulate an object getting scorched.
 
 ## Code
+First, we need to store the material. In this case, the script is a component of the very object:
+```C#
+mat = GetComponent<Renderer>().material;
+```
+
+In the Update we will check if the material should be changed. In this case, we checked if the _Space key_ was pressed. Then:
+
 ```C#
 if (currentScorch < 1) {
     currentScorch += (float) Math.Abs(Math.Sin(Time.deltaTime));

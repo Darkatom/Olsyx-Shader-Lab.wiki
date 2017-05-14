@@ -38,7 +38,7 @@ float4 fragmentShader(vsOut psIn) : SV_Target {
 ```
 We take the _UNITY_LIGHTMODEL_AMBIENT_ to get the ambient light in the scene.
 
-To find out how much light is being diffused by the surface, we need to know find the dot product of the light direction and the normal of the surface. Dot product literally means "how much of v1 goes in v2". 
+To find out how much light is being diffused by the surface, we need to find the dot product of the light direction and the normal of the surface. Dot product literally means "how much of v1 goes in v2". 
 
 Then, we _saturate_ the result. Saturating means we force its value to range from 0 to 1. We could also use the `DotClamped(v1, v2)` function, stored in _UnityStandardBRDF.cginc_, instead of `saturate(dot(v1, v2))`. They are equivalent.
 

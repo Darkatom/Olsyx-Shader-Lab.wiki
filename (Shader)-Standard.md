@@ -1,8 +1,9 @@
+A standard realistic shading for objects.  
+
 ![Standard Shader](https://github.com/Darkatom/Olsyx-Shader-Lab/blob/master/Screenshots/Standard.PNG?raw=true)
 
 For a detailed explanation on the code, check [CatlikeCoding Rendering Tutorials](http://catlikecoding.com/unity/tutorials/). For now, this is the base for all my realistic looking shaders. I expect it will change over time, but they are worth reading.
 
-A standard realistic shading for objects.  
 
 ## Features
 * Indirect Light + Direct Light 

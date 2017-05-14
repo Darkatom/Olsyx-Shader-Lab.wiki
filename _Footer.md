@@ -1,1 +1,1 @@
-**_Olsyx Shader Lab_**                                                                         _LGPL-3 License_
+**_Olsyx Shader Lab_** - _LGPL-3 License_

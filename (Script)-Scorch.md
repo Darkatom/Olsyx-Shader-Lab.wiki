@@ -17,4 +17,6 @@ if (currentScorch < 1) {
 ```
 The variable _currentScorch_ is increased by adding `|sin(deltaTime)|`. We take the absolute value of the function to avoid the negative values of the sinus. 
 
-Once _currentScorch_ value is greater than 1, we stop adding to it. This range could be scaled to the shader's necessities. 
+Then, the value is set in the shader's _\_TransitionValue_ variable, which will handle the transition from healthy to scorched object.
+
+Once it reaches a value greater than 1, we stop adding and stop setting the shader. This range could be scaled to the shader's necessities. 

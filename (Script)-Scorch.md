@@ -11,10 +11,10 @@ if (currentScorch < 1) {
     currentScorch += (float) Math.Abs(Math.Sin(Time.deltaTime));
     if (currentScorch > 1)
         currentScorch = 1;
-
         mat.SetFloat("_TransitionValue", currentScorch);
     }
 }
 ```
 The variable _currentScorch_ is increased by adding `|sin(deltaTime)|`. We take the absolute value of the function to avoid the negative values of the sinus. 
+
 Once _currentScorch_ value is greater than 1, we stop adding to it. This range could be scaled to the shader's necessities. 

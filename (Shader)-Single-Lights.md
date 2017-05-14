@@ -3,8 +3,7 @@ A series of shaders that only manage one type of light. These would be _Ambient_
 
 You may use the _Olsyx Tool Bag_ functions to achieve these effects.
 
-## Code
-### Ambient Light
+## Ambient Light
 Vertex:
 ```HLSL
 float4 vertexShader(float4 v:POSITION) : SV_POSITION{
@@ -18,7 +17,7 @@ fixed4 fragmentShader() : SV_Target{
 }
 ```
 
-### Diffuse Light
+## Diffuse Light
 Vertex:
 ```HLSL
    output.position = mul(UNITY_MATRIX_MVP, v.position);
@@ -49,7 +48,7 @@ This is called the [Lambertian reflectance](https://en.wikipedia.org/wiki/Lamber
 
 **NOTE:** The _UNITY_LIGHTMODEL_AMBIENT_ is a legacy variable now, and shouldn't be used. Check the _Olsyx Tool Bag_ to get how to deal with ambient light.
 
-### Specular Light
+## Specular Light
 [Each feature's code explained as snippets]
 
 ## Sources
